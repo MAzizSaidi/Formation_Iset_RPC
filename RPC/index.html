@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors Game</title>
+    <link rel="stylesheet" href="rps-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-hand-rock"></i> Rock Paper Scissors <i class="fas fa-hand-scissors"></i></h1>
+            <p class="subtitle">The classic game of chance and strategy</p>
+        </header>
+        
+        <main>
+            <div class="game-stats">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="stat-details">
+                        <h3>Wins</h3>
+                        <div class="stat-value" id="wins">0</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <div class="stat-details">
+                        <h3>Draws</h3>
+                        <div class="stat-value" id="draws">0</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-times-circle"></i>
+                    </div>
+                    <div class="stat-details">
+                        <h3>Losses</h3>
+                        <div class="stat-value" id="losses">0</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="game-area">
+                <div class="player-section">
+                    <h2>YOU</h2>
+                    <div class="choice-display player-choice" id="playerChoice">
+                        <div class="choice-placeholder">
+                            <i class="fas fa-question"></i>
+                            <p>Make your choice</p>
+                        </div>
+                    </div>
+                    <div class="choice-buttons">
+                        <button class="choice-btn rock-btn" data-choice="rock">
+                            <i class="fas fa-hand-rock"></i>
+                            <span>Rock</span>
+                        </button>
+                        <button class="choice-btn paper-btn" data-choice="paper">
+                            <i class="fas fa-hand-paper"></i>
+                            <span>Paper</span>
+                        </button>
+                        <button class="choice-btn scissors-btn" data-choice="scissors">
+                            <i class="fas fa-hand-scissors"></i>
+                            <span>Scissors</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="vs-section">
+                    <div class="vs-circle">
+                        <span>VS</span>
+                    </div>
+                    <div class="game-result" id="gameResult">
+                        Choose to begin!
+                    </div>
+                    <div class="round-counter">
+                        Round: <span id="roundNumber">1</span>
+                    </div>
+                </div>
+                
+                <div class="computer-section">
+                    <h2>COMPUTER</h2>
+                    <div class="choice-display computer-choice" id="computerChoice">
+                        <div class="choice-placeholder">
+                            <i class="fas fa-question"></i>
+                            <p>Waiting...</p>
+                        </div>
+                    </div>
+                    <div class="computer-thinking" id="computerThinking">
+                        <div class="thinking-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <p>Thinking...</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="game-controls">
+                <button id="playAgain" class="btn play-btn" disabled>
+                    <i class="fas fa-redo"></i> Play Again
+                </button>
+                <button id="resetScores" class="btn reset-btn">
+                    <i class="fas fa-trash-alt"></i> Reset Scores
+                </button>
+                <button id="autoPlay" class="btn auto-btn">
+                    <i class="fas fa-robot"></i> Auto Play (5 Rounds)
+                </button>
+            </div>
+            
+            <div class="game-history">
+                <h3><i class="fas fa-history"></i> Game History</h3>
+                <div class="history-list" id="historyList">
+                    <div class="history-empty">No games played yet</div>
+                </div>
+            </div>
+            
+            <div class="game-rules">
+                <h3><i class="fas fa-info-circle"></i> How to Play</h3>
+                <div class="rules-content">
+                    <div class="rule">
+                        <div class="rule-icon rock-rule">
+                            <i class="fas fa-hand-rock"></i>
+                        </div>
+                        <p><strong>Rock</strong> beats Scissors</p>
+                    </div>
+                    <div class="rule">
+                        <div class="rule-icon paper-rule">
+                            <i class="fas fa-hand-paper"></i>
+                        </div>
+                        <p><strong>Paper</strong> beats Rock</p>
+                    </div>
+                    <div class="rule">
+                        <div class="rule-icon scissors-rule">
+                            <i class="fas fa-hand-scissors"></i>
+                        </div>
+                        <p><strong>Scissors</strong> beats Paper</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Rock Paper Scissors &copy; 2025 | Made by Aziz Saidi with <i class="fas fa-heart"></i> and JavaScript</p>
+        </footer>
+    </div>
+
+    <script src="rps-script.js"></script>
+</body>
+</html>
